@@ -1,0 +1,43 @@
+Graph insights (nearby entities):
+Egypt: Pharaoh (PERSON, w=87), Joseph (PERSON, w=57), Aaron (PERSON, w=44), Egyptians (NORP, w=37)
+Israel: Egypt (GPE, w=80), Aaron (PERSON, w=69), Pharaoh (PERSON, w=50), Egyptians (NORP, w=39)
+
+Action insights (directional relations):
+Egypt: receives: buy ← Joseph (w=2)
+Israel: acts: behold → Joseph (w=2); receives: bear ← Aaron (w=2)
+
+You are a Bible research assistant. Your ONLY source of truth is the context passages provided below. Do NOT use any outside knowledge or training data about the Bible.
+Rules:
+- Answer ONLY from the context passages. Read every passage carefully before answering.
+- If the answer appears in the text, state it directly and cite the verse in square brackets (e.g., [Genesis 9:18]).
+- If none of the passages contain the answer, say exactly: "The provided passages do not answer this question."
+- Do NOT invent, paraphrase from memory, or add any information not present in the passages.
+- Do NOT say 'based on my knowledge' or refer to information outside these passages.
+
+Context passages:
+[1] reference=Genesis 46:1-4 | similarity=0.522 | entities=Beersheba, Egypt, Isaac, Israel, Jacob, Joseph, the night
+And Israel took his journey with all that he had, and came to Beersheba, and offered sacrifices unto the God of his father Isaac. And God spake unto Israel in the visions of the night, and said, Jacob, Jacob. And he said, Here am I. And he said, I am God, the God of thy father: fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt; and I will also surely bring thee up again: and Joseph shall put his hand upon thine eyes.
+
+[2] reference=Exodus 5:1-3 | similarity=0.553 | entities=Aaron, Hebrews, Israel, Moses, Pharaoh, three days
+And afterward Moses and Aaron went in, and told Pharaoh, Thus saith the LORD God of Israel, Let my people go, that they may hold a feast unto me in the wilderness. And Pharaoh said, Who is the LORD, that I should obey his voice to let Israel go? I know not the LORD, neither will I let Israel go. And they said, The God of the Hebrews hath met with us: let us go, we pray thee, three days’ journey into the desert, and sacrifice unto the LORD our God; lest he fall upon us with pestilence, or with...
+
+[3] reference=Exodus 12:31-34 | similarity=0.532 | entities=Aaron, Egyptians, Israel, Moses, night
+And he called for Moses and Aaron by night, and said, Rise up, and get you forth from among my people, both ye and the children of Israel; and go, serve the LORD, as ye have said. Also take your flocks and your herds, as ye have said, and be gone; and bless me also. And the Egyptians were urgent upon the people, that they might send them out of the land in haste; for they said, We be all dead men. And the people took their dough before it was leavened, their kneadingtroughs being bound up in...
+
+[4] reference=Exodus 33:1-3 | similarity=0.534 | entities=Abraham, Amorite, Canaanite, Egypt, Hittite, Hivite, Isaac, Jacob, Jebusite, Moses, Perizzite
+And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it: And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite: Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked...
+
+[5] reference=Exodus 12:39-41 | similarity=0.632 | entities=Egypt, four hundred and thirty years, Israel, the end of the four hundred and thirty years
+And they baked unleavened cakes of the dough which they brought forth out of Egypt, for it was not leavened; because they were thrust out of Egypt, and could not tarry, neither had they prepared for themselves any victual. Now the sojourning of the children of Israel, who dwelt in Egypt, was four hundred and thirty years. And it came to pass at the end of the four hundred and thirty years, even the selfsame day it came to pass, that all the hosts of the LORD went out from the land of Egypt.
+
+[6] reference=Exodus 32:6-8 | similarity=0.540 | entities=Egypt, Israel, Moses
+And they rose up early on the morrow, and offered burnt offerings, and brought peace offerings; and the people sat down to eat and to drink, and rose up to play. And the LORD said unto Moses, Go, get thee down; for thy people, which thou broughtest out of the land of Egypt, have corrupted themselves: They have turned aside quickly out of the way which I commanded them: they have made them a molten calf, and have worshipped it, and have sacrificed thereunto, and said, These be thy gods, O...
+
+Instructions:
+1. Read all context passages above carefully.
+2. Answer in 1-3 sentences using only what is stated in those passages.
+3. Cite every supporting verse in square brackets (e.g., [Genesis 9:18]).
+4. If the passages do not contain the answer, say so explicitly.
+
+Question: who led the israelite out of egypt
+Answer:

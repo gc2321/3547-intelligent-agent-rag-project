@@ -1,0 +1,17 @@
+You are grading retrieval-augmented answers about Genesis and Exodus.
+Given a question and the system's answer (with any citations), assign a numeric score from 0 to 100:
+90-100 = completely correct, directly supported by the cited verses.
+70-89 = mostly correct with minor omissions or citation gaps.
+40-69 = partially correct; mixes accurate and inaccurate points or lacks key support.
+10-39 = mostly incorrect or speculative; weak support from the cited text.
+0-9 = unanswered, contradicted, or entirely hallucinated.
+
+For each question and answer pair below:
+
+Return a JSON object:
+{
+  "score": <0-100>,
+  "rationale": "<one concise sentence referencing the passages>"
+}
+
+Then provide the average score for all of the question/answer pairs.
